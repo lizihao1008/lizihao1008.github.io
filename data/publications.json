@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-25T16:39:26.034691+00:00",
+  "updated_at": "2026-11-28T14:55:04.858669+00:00",
   "source": "NASA ADS",
   "first_author": [
     {
@@ -159,7 +159,7 @@
       "bibcode": "2023arXiv231009327L",
       "doi": "10.48550/arXiv.2310.09327",
       "arxiv_id": "2310.09327",
-      "citation_count": 22
+      "citation_count": 21
     },
     {
       "title": "First Census of Gas-phase Metallicity Gradients of Star-forming Galaxies in Overdense Environments at Cosmic Noon",
@@ -181,7 +181,7 @@
       "bibcode": "2022ApJ...929L...8L",
       "doi": "10.3847/2041-8213/ac626f",
       "arxiv_id": "2204.03008",
-      "citation_count": 36
+      "citation_count": 37
     },
     {
       "title": "Improved Lyα Tomography Using Optimized Reconstruction with Constraints on Absorption (ORCA)",
@@ -240,7 +240,7 @@
       "bibcode": "2022ApJ...926...70W",
       "doi": "10.3847/1538-4357/ac3974",
       "arxiv_id": "2108.06373",
-      "citation_count": 53
+      "citation_count": 54
     }
   ],
   "extra_library_id": "mq516QaIThmD037jiCsULg",
